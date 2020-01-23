@@ -1,4 +1,4 @@
-# game_manager.java
+# game_manager
 
 ### This class manage the behavior of the robots both in manual mode and in auto mode.
 
