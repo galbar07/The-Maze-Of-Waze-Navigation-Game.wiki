@@ -9,8 +9,7 @@ This class gives the user the option to connect the Data Base.<br />It holds 5 c
 * initHashResult - initializes requiredResults HashMap with the minimum number of score and maximum number of moves.<br />
 * printLog - prints to screen the DB in the format:<br />
  * Id: IdNumber, StageNumber, Score, Date
-* getKML - 
-* allUsers - 
+* getKML - returns the KML file from the DB.<br />
 * getStats - returns a GUI window with all the statistics of the user: score in each stage and number of game played.<br />
 * getRank - returns a GUI window with the user's rank in class for each one of the 11 stages.<br />
 
