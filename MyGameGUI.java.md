@@ -1,11 +1,11 @@
 # MyGameGUI
 
-###  How to play this game you probably asking?<br>
+###  How to play this game, you're probably asking?<br>
 ###  Don't worry it's quite easy:
 ***
 
 
-### 1. Go into simplegameclient.java and press the green play button:
+### 1. Go to simplegameclient.java and press the green play button:
 ### 2. A window will come out you get to choose to play on manual mode or auto mode:
 ![](https://github.com/galbar07/The-Maze-Of-Waze-Navigation-Game/blob/master/images/waze_maze_play.png)
 ### 3.Window will come out and ask you which level you want to play
