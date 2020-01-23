@@ -17,5 +17,5 @@
 
 ### 5. Choose if you want to save a KML file 
 ![](https://github.com/galbar07/The-Maze-Of-Waze-Navigation-Game/blob/master/images/Kml_save.JPG) 
-### 6.Game Over - you can choose if you want to play again or exit the game
+### 6.Game Over - if you'd like to play again just start the process all over again.
 ![](https://github.com/galbar07/The-Maze-Of-Waze-Navigation-Game/blob/master/images/game_is_over.JPG)
